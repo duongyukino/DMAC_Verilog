@@ -62,15 +62,4 @@ Kiểm tra và khắc phục lỗi phổ biến
 - Lỗi biên dịch (mismatch module/port): kiểm tra tên module và file được truyền cho `iverilog` (bạn có thể biên dịch từng nhóm file để cô lập lỗi).
 - Thiếu module: đảm bảo mọi file `.v` cần thiết có trong thư mục hoặc được liệt kê trong lệnh `iverilog`.
 
-Gợi ý tiện dụng (tuỳ chọn)
-- Tạo file `run_sim.sh` hoặc `Makefile` để tự động hóa các lệnh trên. Tôi có thể tạo giúp nếu bạn muốn.
 
-Đóng góp
-- Nếu bạn muốn tôi bổ sung:
-	- bản README bằng tiếng Anh,
-	- `Makefile` hoặc `run_sim.sh` để chạy mô phỏng nhanh,
-	- mô tả chi tiết cho từng module (API, cổng vào/ra),
-vui lòng trả lời yêu cầu tương ứng.
-
----
-README được viết nhằm giúp người khác nhanh chóng hiểu và chạy mô phỏng `DMAC` trong repository này. Nếu muốn, tôi sẽ tiếp tục: tạo script chạy, hoặc chạy mô phỏng và gửi file VCD/ảnh chụp GTKWave.
